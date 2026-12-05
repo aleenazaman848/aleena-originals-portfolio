@@ -1,28 +1,379 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ALEENA ORIGINALS – Aleena Bibi</title>
-<meta name="description" content="Portfolio of Aleena Bibi: Computer Engineering student working on AI, robotics, embedded systems and industrial predictive maintenance.">
-<meta name="theme-color" content="#0B0B0D">
-<meta property="og:type" content="website">
-<meta property="og:title" content="ALEENA ORIGINALS – Aleena Bibi">
-<meta property="og:description" content="The Engineer. The Creator. The Innovator. Computer Engineering | AI | Robotics | Embedded Systems.">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<header><div class="w"><a class="logo" href="#home" aria-label="Aleena Originals home">A<i>•</i>B</a><nav id="nav"></nav></div></header>
-<div id="intro" aria-hidden="true"><span>ALEENA ORIGINALS</span></div><div id="prog"></div><div id="glow"></div><div id="cur"></div><div id="cur2"></div>
-<div id="wipe" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i></div>
-<main id="app"></main>
-<footer><div class="w">© 2026 ALEENA ORIGINALS · Aleena Bibi · Computer Engineering, COMSATS University Islamabad, Attock</div></footer>
-<dialog id="dlg" aria-labelledby="mh"><div id="ma" class="art"></div><div class="db"><h2 id="mh"></h2><div id="mb" style="display:grid;gap:.9rem"></div><button class="btn r" id="mx" style="justify-self:start">Close</button></div></dialog>
 
-<script src="script.js" defer></script>
+<title>ALEENA ORIGINALS | Aleena Bibi</title>
+
+<meta name="description" content="Portfolio of Aleena Bibi, Computer Engineering student, AI enthusiast, creative designer and innovator.">
+<meta name="theme-color" content="#0B0B0D">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="ALEENA ORIGINALS">
+<meta property="og:description" content="The Engineer. The Creator. The Innovator.">
+
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./styles.css">
+
+<style>
+/* Image fallback portfolio styling */
+
+.image-section {
+    padding: 90px 20px;
+}
+
+.image-section .w {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.image-section h1,
+.image-section h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+}
+
+.image-section h1 {
+    font-size: clamp(48px, 8vw, 90px);
+}
+
+.image-section h2 {
+    font-size: 42px;
+}
+
+.image-section p {
+    font-family: 'Figtree', sans-serif;
+    line-height: 1.8;
+}
+
+.portfolio-image {
+    width: 100%;
+    height: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.image-card {
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.image-card h3 {
+    font-family: 'Figtree', sans-serif;
+    margin-top: 15px;
+}
+
+.cv-section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.cv-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.cv-buttons a {
+    display: inline-block;
+    padding: 14px 25px;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    text-decoration: none;
+    font-family: 'Figtree', sans-serif;
+}
+
+@media(max-width:600px) {
+    .image-section {
+        padding: 55px 18px;
+    }
+
+    .image-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="w">
+        <a class="logo" href="#home" aria-label="Aleena Originals home">
+            A<i>•</i>B
+        </a>
+        <nav id="nav"></nav>
+    </div>
+</header>
+
+<!-- ANIMATIONS -->
+<div id="intro" aria-hidden="true">
+    <span>ALEENA ORIGINALS</span>
+</div>
+
+<div id="prog"></div>
+<div id="glow"></div>
+<div id="cur"></div>
+<div id="cur2"></div>
+
+<div id="wipe" aria-hidden="true">
+    <i style="--k:0"></i>
+    <i style="--k:1"></i>
+    <i style="--k:2"></i>
+    <i style="--k:3"></i>
+    <i style="--k:4"></i>
+</div>
+
+<!-- MAIN PORTFOLIO -->
+<main id="app">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="image-section">
+        <div class="w">
+
+            <p>WELCOME TO MY CREATIVE WORLD</p>
+
+            <h1>ALEENA ORIGINALS</h1>
+
+            <h2>The Engineer. The Creator. The Innovator.</h2>
+
+            <p>
+                Computer Engineering Student |
+                Artificial Intelligence |
+                Robotics |
+                Embedded Systems |
+                Creative Design
+            </p>
+
+            <img
+                src="./hero.jpg"
+                alt="Aleena portfolio hero"
+                class="portfolio-image"
+            >
+
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="image-section">
+        <div class="w">
+
+            <h2>ABOUT ME</h2>
+
+            <div class="image-grid">
+
+                <div>
+                    <img
+                        src="./about.jpg"
+                        alt="About Aleena"
+                        class="portfolio-image"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div>
+                    <h2>I'm Aleena Bibi</h2>
+
+                    <p>
+                        I am a Computer Engineering student at
+                        COMSATS University Islamabad, Attock Campus.
+                    </p>
+
+                    <p>
+                        My interests include Artificial Intelligence,
+                        Robotics, Embedded Systems, Industrial IoT,
+                        and innovative engineering solutions.
+                    </p>
+
+                    <p>
+                        I enjoy combining technology, creativity
+                        and problem-solving to develop meaningful projects.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CREATIVE SECTION -->
+    <section id="creative" class="image-section">
+        <div class="w">
+
+            <h2>THE CREATIVE SIDE</h2>
+
+            <p>
+                Creativity is another part of my identity.
+                I enjoy exploring design, visual storytelling
+                and artistic ideas.
+            </p>
+
+            <div class="image-grid">
+
+                <div class="image-card">
+
+                    <img
+                        src="./creative.jpg"
+                        alt="Aleena creative work"
+                        class="portfolio-image"
+                        loading="lazy"
+                    >
+
+                    <h3>Creative Exploration</h3>
+
+                    <p>
+                        Design, creativity and imagination.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="image-section">
+        <div class="w">
+
+            <h2>MY PROJECTS</h2>
+
+            <div class="image-grid">
+
+                <div class="image-card">
+                    <h3>MILLGUARD AI</h3>
+
+                    <p>
+                        AI Based Industrial Wireless Predictive
+                        Maintenance System.
+                    </p>
+
+                    <p>
+                        An engineering project combining AI,
+                        sensors, wireless monitoring and
+                        predictive maintenance.
+                    </p>
+                </div>
+
+                <div class="image-card">
+                    <h3>Computer Engineering</h3>
+
+                    <p>
+                        Exploring embedded systems, electronics,
+                        programming and intelligent technologies.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CV SECTION -->
+    <section id="cv" class="cv-section">
+        <div class="w">
+
+            <h2>MY RESUME</h2>
+
+            <p>
+                Explore my academic background, technical skills,
+                projects and professional profile.
+            </p>
+
+            <div class="cv-buttons">
+
+                <a
+                    href="./Aleena_CV.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    VIEW MY CV ↗
+                </a>
+
+                <a
+                    href="./Aleena_CV.pdf"
+                    download="Aleena_Zaman_CV.pdf"
+                >
+                    DOWNLOAD CV ↓
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="image-section">
+        <div class="w">
+
+            <h2>LET'S CONNECT</h2>
+
+            <p>
+                Interested in technology, innovation,
+                engineering and creative collaboration?
+            </p>
+
+            <a href="./Aleena_CV.pdf" target="_blank">
+                Explore My Professional Profile
+            </a>
+
+        </div>
+    </section>
+
+    <noscript>
+        <p>Please enable JavaScript to view all portfolio features.</p>
+    </noscript>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <div class="w">
+        © 2026 ALEENA ORIGINALS · Aleena Bibi
+        · Computer Engineering
+        · COMSATS University Islamabad, Attock
+    </div>
+</footer>
+
+<!-- PROJECT DIALOG -->
+<dialog id="dlg" aria-labelledby="mh">
+
+    <div id="ma" class="art"></div>
+
+    <div class="db">
+
+        <h2 id="mh"></h2>
+
+        <div id="mb" style="display:grid;gap:.9rem"></div>
+
+        <button class="btn r" id="mx" style="justify-self:start">
+            Close
+        </button>
+
+    </div>
+
+</dialog>
+
+<!-- EXISTING JAVASCRIPT -->
+<script src="./script.js" defer></script>
+
 </body>
 </html>
